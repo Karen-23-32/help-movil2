@@ -1,0 +1,356 @@
+/* --- GENERAL Y CONTENEDOR --- */
+.contenedor-padre {
+  min-height: 100vh;
+  background-color: #f3e8ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+.tarjeta-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.15);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #e9d5ff;
+}
+
+/* --- ENCABEZADOS Y TEXTOS --- */
+.encabezado-seccion, .texto-bienvenida, .mensaje-vacio-texto {
+  text-align: center;
+}
+
+.titulo-seccion { color: #6b21a8; margin: 0 0 8px 0; font-size: 24px; }
+.subtitulo-seccion { color: #7e22ce; font-size: 14px; margin: 0; }
+.texto-bienvenida { color: #581c87; font-size: 15px; margin: 20px 0; }
+.mensaje-vacio-texto { color: #666; font-size: 13px; padding: 20px 0; }
+
+/* --- FORMULARIOS Y CAMPOS --- */
+.formulario-flex, .tarjeta-auto, .seccion-conductor {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-flex { gap: 14px; }
+
+.label-campo {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #581c87;
+  font-size: 14px;
+}
+
+.input-campo, .input-buscador {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #d8b4fe;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #faf5ff;
+}
+
+.input-campo:focus, .input-buscador:focus { border-color: #9333ea; }
+.input-buscador { border-radius: 8px; border-color: #ddd; }
+
+.select-rol { cursor: pointer; font-weight: bold; color: #6b21a8; }
+.fila-doble { display: flex; gap: 8px; }
+.columna-mitad { flex: 1; }
+
+/* --- TARJETAS ESPECÍFICAS (AUTO Y CONDUCTOR) --- */
+.tarjeta-auto {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #f3e8ff;
+  border-radius: 12px;
+  border: 1.5px dashed #c084fc;
+  gap: 10px;
+}
+
+.titulo-auto { margin: 0; color: #6b21a8; text-align: center; }
+.label-subtexto { font-size: 12px; }
+
+.seccion-conductor {
+  background-color: #fcf5ff;
+  border: 1px solid #e9d5ff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 10px;
+  gap: 12px;
+}
+
+.subtitulo-conductor { color: #6b21a8; font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+
+/* --- BOTONES (GENERAL) --- */
+.btn-principal, .btn-cerrar-sesion {
+  padding: 12px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.btn-principal { background-color: #9333ea; box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3); }
+.btn-principal:hover { background-color: #7e22ce; }
+
+.btn-cerrar-sesion { background-color: #dc2626; box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3); }
+.btn-cerrar-sesion:hover { background-color: #b91c1c; }
+
+.btn-secundario { padding: 10px; background-color: transparent; color: #7e22ce; border: none; cursor: pointer; font-size: 13px; }
+
+.btn-aceptar-peticion, .btn-cancelar-peticion, .btn-solicitar-asiento {
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-aceptar-peticion { background-color: #4caf50; padding: 8px 14px; border-radius: 6px; font-size: 12px; }
+.btn-cancelar-peticion { background-color: #f44336; padding: 8px 14px; border-radius: 6px; font-size: 12px; }
+
+.btn-solicitar-asiento {
+  background-color: #4caf50;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+.btn-solicitar-asiento:hover { background-color: #45a049; }
+.btn-solicitar-asiento:disabled { background-color: #cccccc; color: #666666; cursor: not-allowed; }
+
+/* --- NAVEGACIÓN Y TABS --- */
+.barra-navegacion { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
+
+.btn-tab {
+  flex: 1;
+  padding: 8px 12px;
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  border: 1px solid #d8b4fe;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+.btn-tab.activo { background-color: #9333ea; color: white; border-color: #9333ea; }
+.btn-tab:hover:not(.activo) { background-color: #e9d5ff; }
+
+/* --- MENSAJES Y ALERTAS --- */
+.mensaje-exito {
+  background-color: #dcfce7;
+  color: #15803d;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #86efac;
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* --- TARJETAS DE VIAJE Y CONTENEDORES --- */
+.contenedor-buscador { margin-bottom: 16px; }
+
+.tarjeta-viaje-separada {
+  border: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.encabezado-tarjeta-separada { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.titulo-ruta { font-weight: bold; font-size: 15px; color: #333; }
+
+.grid-detalles-viaje {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.contenedor-acciones-fila { display: flex; gap: 10px; justify-content: flex-end; align-items: center; }
+
+/* --- BADGES DE ESTADO --- */
+.badge-estado-base { padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; color: #ffffff; display: inline-block; }
+.badge-aceptado { background-color: #4caf50; }
+.badge-cancelado { background-color: #f44336; }
+.badge-pendiente { background-color: #ff9800; }
+.badge-disponible { background-color: #2196f3; }
+
+/* --- SEPARADOR --- */
+.separador { border: none; border-top: 1px solid #f3e8ff; margin: 10px 0; }
+
+/* --- ESTILOS DE VIAJES Y SOLICITUDES --- */
+.contenedor-viajes-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta-viaje-aislada {
+  border: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.encabezado-tarjeta-aislada {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.texto-ruta-titulo {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.grid-detalles-aislados {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  font-size: 13px;
+  color: #555;
+  margin-top: 6px;
+}
+
+.acciones-fila-aislada {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: flex-end;
+}
+
+.btn-verde-accion {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-rojo-accion {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.badge-estado-aislado {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 11px;
+  color: white;
+  display: inline-block;
+}
+
+.estado-aceptado { background-color: #2e7d32; }
+.estado-rechazado { background-color: #c62828; }
+.estado-pendiente { background-color: #ef6c00; }
+
+.texto-vacio-aislado {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  padding: 15px 0;
+}
+
+/* --- ESTILOS PARA FOTOGRAFÍA DE REGISTRO --- */
+.input-archivo {
+  padding: 8px;
+  background-color: #faf5ff;
+  cursor: pointer;
+}
+
+.contenedor-vista-previa {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.vista-previa-foto {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #9333ea;
+  box-shadow: 0 4px 10px rgba(147, 51, 234, 0.2);
+}
+
+/* --- ESTILOS PARA FOTO EN INICIO Y PERFIL --- */
+.contenedor-perfil-inicio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.foto-perfil-inicio {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #9333ea;
+  box-shadow: 0 4px 12px rgba(147, 51, 234, 0.25);
+  margin-bottom: 5px;
+}
+
+.correo-inicio {
+  color: #7e22ce;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Contenedor principal del mapa */
+.contenedor-mapa-principal {
+  position: relative;
+  width: 100%;
+  height: 350px; /* O la altura que prefieras para que luzca bien junto al formulario */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+.info-card {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 1000;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
